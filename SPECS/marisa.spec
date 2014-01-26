@@ -1,6 +1,6 @@
 Name:		marisa
 Version:	0.2.4
-Release:	1%{?dist}.1
+Release:	3%{?dist}
 Summary:	Static and spece-efficient trie data structure library
 
 License:	BSD or LGPL
@@ -153,6 +153,12 @@ find $RPM_BUILD_ROOT -name 'perllocal.pod' -exec rm -f {} ';'
 
 
 %changelog
+* Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 0.2.4-3
+- Mass rebuild 2014-01-24
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 0.2.4-2
+- Mass rebuild 2013-12-27
+
 * Wed Sep  4 2013 Daiki Ueno <dueno@redhat.com> - 0.2.4-1.1
 - use 'ruby(release)' on RHEL 7 as well as Fedora 19 (Closes: #1002870)
 - disable workaround for ruby bindings needed for earlier Fedora 19
